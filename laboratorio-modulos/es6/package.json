@@ -1,0 +1,13 @@
+{
+    "name": "es6",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Módulos ES6 - Laboratorio de Módulos JavaScript",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}

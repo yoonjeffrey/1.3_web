@@ -1,0 +1,13 @@
+{
+  "name": "commonjs",
+  "version": "1.0.0",
+  "description": "Módulos CommonJS - Laboratorio de Módulos JavaScript",
+  "main": "index.cjs",
+  "scripts": {
+    "start": "node index.cjs",
+    "test": "node index.cjs calc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
